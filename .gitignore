@@ -1,0 +1,7 @@
+build/
+.vscode/
+.DS_Store
+*.o
+*.out
+*.exe
+compile_commands.json
